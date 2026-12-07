@@ -204,8 +204,8 @@ def train_model(model, train_loader, test_loader, num_epochs=10):
               f'Validation Loss: {val_loss:.4f}')
 
     # Plot training and validation loss
-    print("Name: Sivasakthi S")
-    print("Register Number: 212225040418")
+    print("Name: MARIMUTHU MATHAVAN ")
+    print("Register Number: 212224230153 ")
 
     plt.figure(figsize=(8, 6))
 
@@ -265,8 +265,8 @@ def test_model(model, test_loader):
     # Compute confusion matrix
     cm = confusion_matrix(all_labels, all_preds)
 
-    print("Name: Sivasakthi S")
-    print("Register Number: 212225040418")
+    print("Name: MARIMUTHU MATHAVAN")
+    print("Register Number: 212224230153")
 
     plt.figure(figsize=(8, 6))
 
@@ -285,8 +285,8 @@ def test_model(model, test_loader):
     plt.show()
 
     # Classification Report
-    print("Name: Sivasakthi S")
-    print("Register Number: 212225040418")
+    print("Name: MARIMUTHU MATHAVAN ")
+    print("Register Number: 212224230153 ")
 
     print("Classification Report:")
 
